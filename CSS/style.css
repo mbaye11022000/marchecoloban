@@ -1,0 +1,178 @@
+/* style.css */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+
+.profile {
+    width: 100%;
+    max-width: 300px; /* limite pour grand écran */
+    height: auto;
+    object-fit: cover;
+    border-radius: 10%;
+    display: block;
+    margin: 0 auto; /* centre le logo */
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+}
+
+
+
+header {
+    background-color: #1f3c88;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+nav {
+    background-color: #14274e;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 10px 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.intro {
+    padding: 30px 0;
+    text-align: center;
+}
+
+.highlights {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.highlights .box {
+    
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #1f3c88;
+    min-width: 250px;
+    flex: 1 1 250px; /* flex-grow, flex-shrink, base width */
+}
+
+
+
+footer {
+    background-color: #1f3c88;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+}
+
+
+    .submit-testimonial {
+        margin-top: 50px;
+        padding: 20px;
+        background: #f4f7fc;
+        border-radius: 10px;
+    max-width: 600px;
+    margin: 50px auto; /* centre sur écran large */
+    }
+
+    .submit-testimonial input,
+    .submit-testimonial textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .submit-testimonial button {
+        margin-top: 15px;
+        background-color: #1f3c88;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        width: 100%; /* bouton prend toute la largeur sur mobile */
+    }
+
+    footer {
+        background: #111;
+        color: #fff;
+        text-align: center;
+        padding: 20px 0;
+    }
+    
+    .social-icons a {
+        color: #fff;
+        margin: 0 10px;
+        font-size: 22px;
+        text-decoration: none;
+    }
+    
+    .social-icons a:hover {
+        color: #f0c330;
+    }
+    
+    img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 480px) {
+    .intro h2 {
+        font-size: 1.4rem;
+    }
+
+    .highlights .box {
+        margin: 10px 0;
+    }
+
+    footer {
+        font-size: 0.9rem;
+    }
+}
+
+
+
+
+
+
